@@ -501,6 +501,11 @@ Desiata hlava zákona, tvorená jediným paragrafom, zavádza samostatnú skutko
 
 Jedenásta, záverečná hlava zákona združuje spoločné, prechodné a záverečné ustanovenia rôznorodej povahy. Paragraf 67 zakotvuje všeobecnú povinnosť mlčanlivosti príslušníkov zboru, ktorá je štandardným sprievodným prvkom výkonu verejnej moci pri práci s citlivými informáciami. Kritériom, ktoré určuje rozsah tejto povinnosti, je záujem dotknutých právnických a fyzických osôb na utajení konkrétnej skutočnosti pred nepovolanou osobou, teda nejde o absolútnu, neobmedzenú mlčanlivosť o všetkom, s čím sa príslušník v službe stretne, ale o mlčanlivosť viazanú na ochranu legitímnych záujmov tretích osôb. Zákon súčasne stanovuje dôležitú výnimku, ktorá vylučuje z rozsahu mlčanlivosti oznámenie kriminality alebo inej protispoločenskej činnosti, čím sa zabraňuje tomu, aby sa povinnosť mlčanlivosti mohla zneužiť na krytie trestnej alebo inak protispoločenskej činnosti, ku ktorej sa príslušník náhodou dostal pri výkone služby; táto výnimka má povahu whistleblowerskej ochrany a je v súlade so všeobecným verejným záujmom na odhaľovaní trestnej činnosti. Druhá veta zakotvuje mechanizmus zbavenia mlčanlivosti, ktorý je výlučne v právomoci ministra, čo je logické vzhľadom na citlivosť informácií, s ktorými sa príslušníci zboru bežne stretávajú (napríklad v súvislosti s osobami vo výkone väzby a trestu), a zabraňuje tomu, aby o zbavení mlčanlivosti mohli rozhodovať nižšie zložky riadenia zboru.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Tdo/72/2021](https://obcan.justice.sk/content/public/item/07471ab8-77b4-4c07-a5ba-15a014f2c1cf) — 17. 1. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Tdo-72-2021.md)
+  > „V tejto súvislosti dovolací súd poukazuje na závery súdnej judikatúry, z ktorej vyplýva, že k zbaveniu mlčanlivosti svedka v trestnom konaní podľa osobitných predpisov (v danom prípade zákona č. č. 4/2001 Z. z. o Zbore väzenskej a justičnej stráže), nedochádza vo vzťahu ku konkrétnemu procesnému úkonu trestného konania (napr. k výsluchu), ale k účasti dotknutej osoby na úkonoch trestného konania v rozsahu, ktorý ustanovuje osobitný predpis (R 127/2012).“
+
 ### § 67a
 
 **Doslovné znenie:**

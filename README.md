@@ -10,7 +10,11 @@ Viz [INDEX.md](INDEX.md) — kompletný prehľad kapitol podľa systematiky zák
 
 ## Metóda
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo štátneho portálu Slov-Lex), bez využitia živej právnej databázy. **Judikatúra nie je súčasťou tejto verzie** — bude doplnená v samostatnej neskoršej fáze, rovnako ako u sesterských komentárov tohto autora.
+Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo štátneho portálu Slov-Lex), bez využitia živej právnej databázy. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)**.
+
+## Judikatúra
+
+Ku komentovaným ustanoveniam je doplnený výber judikatúry z miestnych zdrojov (rozhodnutia Najvyššieho súdu SR a Najvyššieho správneho súdu SR): spisová značka, dátum, odkaz na plný text a doslovná citácia z odôvodnenia. Prehľad všetkých citovaných rozhodnutí: [judikatura/README.md](judikatura/README.md). Právne zásady a judikatúrne tézy podľa ustanovení: [ZASADY.md](ZASADY.md).
 
 ## Licencia
 
