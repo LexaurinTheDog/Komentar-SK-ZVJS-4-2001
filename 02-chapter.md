@@ -173,6 +173,10 @@ Toto ustanovenie otvára štvrtý oddiel zákona a predstavuje kľúčový katal
 - *NSS SR* [6Ssk/23/2025](https://obcan.justice.sk/content/public/item/982e03f3-c6f9-40bb-8dae-b66fde087079) — 27. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-23-2025.md)
   > „Podľa § 31 ods. 1 písm. p) zákona č. 4/2001 Z. z., je strelná zbraň donucovacím prostriedkom slúžiacim na predchádzanie, zamedzenie alebo odstránenie protiprávneho konania obvinených, odsúdených, dodávaných osôb a iných osôb. Nejde teda o estetický doplnok ani o atrapu s preventívnym účinkom (i keď jej samotné viditeľné nosenie môže mať odstrašujúci efekt).“
 
+**Voľba donucovacieho prostriedku ako rozhodovanie o právach.** Súd pri výklade právomoci príslušníka poukázal na podmienky predchádzajúce použitiu donútenia aj na rozhodovanie podľa konkrétnych okolností zákroku. Príslušník rozhoduje, či a ako zasiahne do práv odsúdeného, ktorý je povinný plniť jeho pokyny. V tejto kombinácii rozhodovania a možnosti vynútenia súd identifikoval výkon verejnej moci aj pri posudzovaní prekročenia zákonných medzí zásahu.
+
+*NS SR, uznesenie zo dňa 31. 3. 2020, [2Tdo/51/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126997), ECLI:SK:NSSR:2020:7217010646.1.*
+
 ### § 32
 
 **Doslovné znenie:**
@@ -201,6 +205,10 @@ Ustanovenie upravuje osobitný, kolektívny druh zákroku — služobný zákrok
 > (2) Pri eskortovaní alebo predvádzaní obvineného, odsúdeného alebo dodávaní osoby, ak kladie pasívny odpor, alebo ak iná osoba pri protiprávnom konaní kladie pasívny odpor, je príslušník zboru oprávnený použiť hmaty a chvaty; na odvádzacie alebo znehybňujúce techniky alebo na tlak na citlivé miesta je príslušník zboru oprávnený použiť aj obušok alebo tonfu.
 
 Ustanovenie zoskupuje päť konkrétnych donucovacích prostriedkov strednej intenzity — hmaty, chvaty, údery a kopy sebaobrany, slzotvorné prostriedky, obušok, tonfu a šokové paralyzátory — a stanovuje spoločné účelové dôvody ich použitia. Ide o klasický katalóg situácií typických pre väzenskú prax: obranu pred bezprostredným útokom, potlačenie výtržnosti alebo ruvačky medzi väznenými osobami, prekonanie aktívneho odporu pri predvádzaní, zabránenie násilnému vstupu nepovolaných osôb a prekonanie odporu smerujúceho k mareniu účelu výkonu väzby, trestu alebo detencie. Spoločným menovateľom všetkých piatich písmen odseku 1 je existencia aktívneho, bezprostredne hroziaceho alebo trvajúceho protiprávneho konania — tieto prostriedky teda nemožno použiť preventívne bez konkrétneho, aktuálneho dôvodu. Odsek 2 potom rieši odlišnú, miernejšiu situáciu — pasívny odpor pri eskortovaní alebo predvádzaní, kedy zákon obmedzuje použiteľné prostriedky len na hmaty a chvaty, prípadne na obušok či tonfu, ale výslovne len na odvádzacie alebo znehybňujúce techniky alebo tlak na citlivé miesta, nie na ich údery. Toto odstupňovanie odráža zásadu primeranosti — pri pasívnom odpore (napríklad odmietnutie chôdze, sedenie na zemi) je intenzita prípustného donucovacieho zásahu podstatne nižšia než pri aktívnom útoku alebo odpore.
+
+**Zákonný dôvod použitia sily.** Najvyšší súd pri posúdení konania príslušníka zboru vychádzal aj z účelov, na ktoré odsek 1 dovoľuje použiť vybrané donucovacie prostriedky. V skutku, podľa ktorého príslušník počas služby udrel odsúdeného a chytil ho za krk pre otázku o zubnom vyšetrení, nenašiel zákonný základ na použitie násilia. Oprávnenie rozhodnúť o použití sily za zákonom určených podmienok pritom vysvetľovalo mocenskú povahu zásahu.
+
+*NS SR, uznesenie zo dňa 31. 3. 2020, [2Tdo/51/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126997), ECLI:SK:NSSR:2020:7217010646.1.*
 
 ### § 34
 

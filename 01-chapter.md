@@ -90,6 +90,10 @@ Písmená i) až u) upravujú širokú škálu ďalších špecializovaných úl
 
 Písmeno v) obsahuje generálnu klauzulu, podľa ktorej zbor plní úlohy orgánu štátnej správy a iné úlohy, ak tak ustanovuje tento zákon alebo osobitný predpis — táto klauzula umožňuje, aby sa katalóg úloh zboru priebežne rozširoval aj prostredníctvom iných právnych predpisov bez potreby opakovanej novelizácie tohto výpočtu. Napokon odsek 2 dopĺňa, že zbor v rozsahu svojej pôsobnosti plní aj úlohy na úseku prevencie, čím sa zdôrazňuje, že poslaním zboru nie je len represívne alebo ochranné pôsobenie, ale aj predchádzanie protiprávnemu konaniu.
 
+**Od pôsobnosti zboru k právomoci príslušníka.** Najvyšší súd vychádzal z úloh zboru pri strážení odsúdených, dozore a dohľade nad nimi aj pri zabezpečovaní zdravotnej starostlivosti. Pri posudzovaní násilia voči odsúdenému, ktorý sa pýtal na zubné vyšetrenie, následne skúmal konkrétne oprávnenie zverené príslušníkovi na plnenie týchto úloh. Rozhodovací prvok našiel v právomoci použiť donucovacie prostriedky podľa § 31 a § 33.
+
+*NS SR, uznesenie zo dňa 31. 3. 2020, [2Tdo/51/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126997), ECLI:SK:NSSR:2020:7217010646.1.*
+
 ### § 5
 
 **Doslovné znenie:**
@@ -125,6 +129,10 @@ Odsek 4 napokon zveruje ministrovi právomoc určiť podrobnosti o vyobrazení a
 Odsek 2 zakotvuje informačnú (poučovaciu) povinnosť príslušníka zboru — pri výkone služby spojenej so zásahom do práv alebo slobôd osoby je povinný túto osobu čo najskôr poučiť o jej právach vyplývajúcich zo zákona alebo z osobitného predpisu. Táto povinnosť má zásadný význam pre reálnu vymáhateľnosť práv dotknutých osôb, keďže bez poučenia by mnohé procesné a hmotnoprávne záruky (napríklad právo odmietnuť vysvetlenie podľa § 12 ods. 4, právo odmietnuť prehliadku podľa § 14 ods. 5) zostali v praxi nevyužité.
 
 Odsek 3 definuje pojem „výkon služby“ ako legislatívnu skratku, ktorá sa používa v celom zákone — ide o akúkoľvek činnosť príslušníka zboru spojenú s plnením úloh podľa tohto zákona alebo podľa osobitných predpisov. Táto definícia je dôležitá pre rozlíšenie medzi konaním príslušníka v rámci výkonu služby a jeho konaním mimo služby, keďže zákon na oba tieto stavy viaže odlišný režim povinností a oprávnení, ako to vyplýva napríklad z nasledujúceho § 7 ods. 2, ktorý upravuje osobitnú povinnosť zakročiť aj mimo výkonu služby.
+
+**Ochrana dôstojnosti pri výkone služby.** Opakované údery do tváre a uchopenie odsúdeného za krk v reakcii na otázku o zubnom vyšetrení posúdil súd ako násilie bez zákonného základu. Porušenie povinnosti príslušníka podľa odseku 1 spojil s konkrétnymi právami odsúdeného podľa § 3 ods. 1 a § 37 ods. 1 zákona o výkone trestu odňatia slobody. Táto väzba bola významná pre záver, že išlo o nezákonný výkon právomoci verejného činiteľa.
+
+*NS SR, uznesenie zo dňa 31. 3. 2020, [2Tdo/51/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126997), ECLI:SK:NSSR:2020:7217010646.1.*
 
 ### § 7
 
